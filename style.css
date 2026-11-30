@@ -233,6 +233,19 @@ details[open] > summary {
     color: #fff;
 }
 
+.story a.song-link,
+.story a.song-link:visited {
+    color: #e8c9a4;
+    text-decoration: underline;
+    text-decoration-color: rgba(232, 201, 164, 0.55);
+    text-underline-offset: 3px;
+}
+
+.story a.song-link:hover {
+    color: #fff1df;
+    text-decoration-color: rgba(255, 241, 223, 0.8);
+}
+
 blockquote {
     border-left: 4px solid var(--accent-color);
     margin: 20px 0;
