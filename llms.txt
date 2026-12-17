@@ -4,6 +4,7 @@
 
 - Официальный сайт: https://ivan-antonov1309.github.io/dusharobota/
 - Тексты песен и либретто: https://ivan-antonov1309.github.io/dusharobota/lyrics.html
+- Сайд-проект «Острые моменты»: https://ivan-antonov1309.github.io/dusharobota/ostrye-momenty.html
 - Яндекс Музыка: https://music.yandex.ru/artist/25390251
 - VK Музыка: https://vk.com/artist/dusharobota
 - Звук: https://zvuk.com/artist/214091443
@@ -54,3 +55,9 @@
 - **Волк и семеро козлят (Сингл)** (07.03.2027)
 - **Рок опера робопёс Дружок** (17.03.2027)
 - **Колобок (Сингл)** (коллаборация с группой «Острые моменты», 10.04.2027)
+
+## Сайд-проект «Острые моменты»
+
+- Страница проекта: https://ivan-antonov1309.github.io/dusharobota/ostrye-momenty.html
+- Описание: отдельный музыкальный проект Ивана Антонова с акустическими переосмыслениями песен «Души Робота» и собственными композициями.
+- Ссылки: [Яндекс Музыка](https://music.yandex.ru/artist/25681839), [VK Музыка](https://vk.ru/artist/2268329768217153165), [Группа VK](https://vk.ru/club240521694)
