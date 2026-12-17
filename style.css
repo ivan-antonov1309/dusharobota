@@ -1,4 +1,4 @@
-﻿:root {
+:root {
     /* Новая цветовая палитра: глубокий космический синий вместо черного */
     --bg-color: #0f172a;
     --text-color: #f8fafc;
@@ -126,7 +126,8 @@ h2 {
 }
 
 /* Стили карточек (аккордеонов) */
-details {
+details,
+.project-card {
     background: rgba(15, 20, 35, 0.6); /* Полупрозрачные карточки, чтобы было видно анимацию */
     border: 1px solid rgba(14, 165, 233, 0.2); /* Голубоватая рамка */
     border-radius: 12px;
@@ -276,7 +277,7 @@ footer {
 /* Стили для вкладок */
 .tabs-header {
     display: flex;
-    gap: 30px;
+    gap: 22px;
     margin-top: 50px;
     margin-bottom: 30px;
     border-bottom: 2px solid rgba(255,255,255,0.1);
@@ -284,7 +285,8 @@ footer {
 }
 
 .tabs-header .tab {
-    font-size: 2rem;
+    white-space: nowrap;
+    font-size: 1.8rem;
     font-weight: bold;
     color: rgba(255,255,255,0.5);
     text-decoration: none;
@@ -422,5 +424,36 @@ footer {
     blockquote {
         padding: 10px 15px;
         margin: 15px 0;
+    }
+}
+
+
+/* Раздел «Острые моменты» */
+.project-card .accordion-content {
+    animation: none;
+}
+.project-card .project-links {
+    justify-content: flex-start;
+    margin: 25px 0 30px;
+}
+.project-card .vk-widget {
+    margin-bottom: 0;
+}
+.playlist-fallback {
+    display: inline-block;
+    color: var(--accent-color);
+    margin-top: 12px;
+    font-weight: 600;
+    text-underline-offset: 3px;
+}
+@media (max-width: 600px) {
+    .tabs-header {
+        gap: 8px 14px;
+    }
+    .tabs-header .tab {
+        font-size: 1.15rem;
+    }
+    .project-card .project-links {
+        gap: 10px;
     }
 }
