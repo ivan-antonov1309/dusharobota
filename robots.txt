@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ivan-antonov1309.github.io/dusharobota/sitemap.xml
