@@ -4,6 +4,7 @@
 
 - Сайт проекта: https://ivan-antonov1309.github.io/dusharobota/
 - Тексты песен: https://ivan-antonov1309.github.io/dusharobota/lyrics.html
+- Каталог для ИИ (`llms.txt`): https://ivan-antonov1309.github.io/dusharobota/llms.txt
 - Яндекс Музыка: https://music.yandex.ru/artist/25390251
 - VK Музыка: https://vk.com/artist/dusharobota
 - Звук: https://zvuk.com/artist/214091443
